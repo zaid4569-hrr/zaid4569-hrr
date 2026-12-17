@@ -1,0 +1,25 @@
+{
+  "username": "zaid4569-hrr",
+  "name": "Harshal Rokde (zaid)",
+  "accent": "#d7ff3c",
+  "roles": ["Software Developer", "Python & TypeScript", "AI & Security"],
+  "chips": ["@zaid4569-hrr", "building in public"],
+  "headlines": [
+    "I build AI-driven tools, simulations, and web apps.",
+    "Open source: NetGuard-AI and Space-simulation.",
+    "Shipping Python and TypeScript projects on GitHub."
+  ],
+  "about": "Developer building with Python and TypeScript—from AI-driven network security compliance (NetGuard-AI) to physics simulations and web apps.",
+  "now": "working on College-Community- and portfolio_hrr.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@zaid4569-hrr", "url": "https://github.com/zaid4569-hrr"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "NetGuard-AI", "description": "AI-driven multi-vendor network security compliance auditor.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Space-simulation", "description": "Interactive space simulation built in Python.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "portfolio_hrr", "description": "Personal developer portfolio built with TypeScript.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "College-Community-", "description": "College community platform built with Python.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "ts", "react", "nodejs", "docker", "git"]
+}
